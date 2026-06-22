@@ -1,0 +1,103 @@
+entitlement_id,user_id,system,role_assigned,permission_level,is_privileged,grant_date,granted_by,last_used_date,business_justification
+E0001,U001,Entra ID,EntraID-GlobalAdmin,Admin,Yes,2022-04-04,System Auto-Provision,2026-03-16,Departmental standard access
+E0002,U001,Epic EHR,Epic-ClinicalViewer,Write,No,2023-12-08,A. Reyes (IAM Team),2026-03-21,Departmental standard access
+E0003,U002,Entra ID,EntraID-AppOwner,Write,No,2021-02-12,J. Okafor (IT Security),2026-03-20,Required for role responsibilities
+E0004,U002,Epic EHR,Epic-ClinicalViewer,Read,No,2023-04-13,System Auto-Provision,2026-03-07,Required for role responsibilities
+E0005,U003,Entra ID,EntraID-AppOwner,Write,No,2023-04-15,J. Okafor (IT Security),2026-03-16,Required for role responsibilities
+E0006,U003,Epic EHR,Epic-RecordsAdmin,Admin,Yes,2025-06-19,System Auto-Provision,2026-03-01,Approved during onboarding
+E0007,U004,Entra ID,EntraID-User,Read,No,2020-04-15,J. Okafor (IT Security),2026-03-07,Approved during onboarding
+E0008,U004,Epic EHR,Epic-ClinicalDocumenter,Write,No,2022-08-17,J. Okafor (IT Security),2026-03-17,Required for role responsibilities
+E0009,U005,Entra ID,EntraID-Helpdesk,Write,No,2022-01-15,A. Reyes (IAM Team),2025-07-04,Departmental standard access
+E0010,U005,Epic EHR,Epic-RecordsAdmin,Admin,Yes,2024-11-19,A. Reyes (IAM Team),2026-03-01,Manager requested
+E0011,U005,Finance ERP,ERP-APClerk,Read,No,2024-11-07,J. Okafor (IT Security),2025-09-03,Required for role responsibilities
+E0012,U006,Entra ID,EntraID-User,Read,No,2023-04-26,J. Okafor (IT Security),2026-03-16,Departmental standard access
+E0013,U006,Epic EHR,Epic-ClinicalDocumenter,Read,No,2024-10-16,A. Reyes (IAM Team),2026-03-16,Approved during onboarding
+E0014,U006,Finance ERP,ERP-APClerk,Read,No,2025-06-10,J. Okafor (IT Security),2026-03-27,Required for role responsibilities
+E0015,U006,Finance ERP,ERP-APApprover,Admin,Yes,2025-09-22,A. Reyes (IAM Team),2026-03-25,Required for role responsibilities
+E0016,U007,Entra ID,EntraID-GlobalAdmin,Admin,Yes,2022-02-06,A. Reyes (IAM Team),2026-03-15,N/A
+E0017,U007,Finance ERP,ERP-FinanceAdmin,Admin,Yes,2021-11-10,J. Okafor (IT Security),2026-03-05,Departmental standard access
+E0018,U008,Entra ID,EntraID-GlobalAdmin,Admin,Yes,2026-02-22,A. Reyes (IAM Team),2026-03-22,
+E0019,U008,Epic EHR,Epic-ClinicalDocumenter,Read,No,2025-01-13,A. Reyes (IAM Team),2026-03-17,Departmental standard access
+E0020,U008,Finance ERP,ERP-FinanceAdmin,Admin,Yes,2022-05-26,J. Okafor (IT Security),2026-03-21,Departmental standard access
+E0021,U009,Entra ID,EntraID-AppOwner,Read,No,2022-02-28,System Auto-Provision,2025-09-20,Departmental standard access
+E0022,U010,Entra ID,EntraID-AppOwner,Write,No,2023-03-10,System Auto-Provision,2026-03-22,Required for role responsibilities
+E0023,U010,Epic EHR,Epic-OrderEntry,Admin,Yes,2023-12-28,J. Okafor (IT Security),2026-03-27,Approved during onboarding
+E0024,U011,Entra ID,EntraID-User,Read,No,2023-10-30,System Auto-Provision,2026-03-25,Departmental standard access
+E0025,U012,Entra ID,EntraID-Helpdesk,Write,No,2022-10-25,System Auto-Provision,2026-03-14,Departmental standard access
+E0026,U012,Epic EHR,Epic-ClinicalDocumenter,Write,No,2025-06-03,System Auto-Provision,2026-03-14,Required for role responsibilities
+E0027,U013,Entra ID,EntraID-AppOwner,Write,No,2026-02-24,A. Reyes (IAM Team),2026-02-24,Required for role responsibilities
+E0028,U013,Epic EHR,Epic-ClinicalDocumenter,Read,No,2024-07-09,A. Reyes (IAM Team),2025-01-28,Required for role responsibilities
+E0029,U014,Entra ID,EntraID-AppOwner,Write,No,2025-11-11,J. Okafor (IT Security),2026-03-05,Departmental standard access
+E0030,U014,Epic EHR,Epic-ClinicalViewer,Write,No,2026-03-01,A. Reyes (IAM Team),2026-04-01,Required for role responsibilities
+E0031,U015,Entra ID,EntraID-User,Read,No,2023-08-27,System Auto-Provision,2026-03-15,Departmental standard access
+E0032,U015,Epic EHR,Epic-ClinicalDocumenter,Write,No,2023-05-03,A. Reyes (IAM Team),2026-03-08,Approved during onboarding
+E0033,U016,Entra ID,EntraID-Helpdesk,Write,No,2023-06-14,System Auto-Provision,2026-03-29,Approved during onboarding
+E0034,U016,Epic EHR,Epic-ClinicalViewer,Write,No,2025-03-20,System Auto-Provision,2026-03-16,Approved during onboarding
+E0035,U017,Entra ID,EntraID-AppOwner,Read,No,2025-07-22,J. Okafor (IT Security),2025-08-13,Approved during onboarding
+E0036,U017,Epic EHR,Epic-ClinicalDocumenter,Read,No,2026-02-13,J. Okafor (IT Security),2025-07-09,Departmental standard access
+E0037,U018,Entra ID,EntraID-User,Write,No,2025-01-28,J. Okafor (IT Security),2026-03-22,Required for role responsibilities
+E0038,U018,Epic EHR,Epic-ClinicalViewer,Write,No,2026-02-26,J. Okafor (IT Security),2026-03-02,Required for role responsibilities
+E0039,U019,Entra ID,EntraID-AppOwner,Read,No,2024-10-27,J. Okafor (IT Security),2026-03-27,Required for role responsibilities
+E0040,U019,Epic EHR,Epic-ClinicalDocumenter,Write,No,2025-01-29,System Auto-Provision,2026-03-25,Departmental standard access
+E0041,U020,Entra ID,EntraID-Helpdesk,Read,No,2023-12-18,J. Okafor (IT Security),2026-03-09,Departmental standard access
+E0042,U020,Epic EHR,Epic-ClinicalViewer,Write,No,2023-09-25,A. Reyes (IAM Team),2026-03-09,Required for role responsibilities
+E0043,U021,Entra ID,EntraID-AppOwner,Write,No,2024-08-15,J. Okafor (IT Security),2026-03-22,Approved during onboarding
+E0044,U021,Epic EHR,Epic-ClinicalDocumenter,Write,No,2023-11-23,A. Reyes (IAM Team),2026-03-04,Departmental standard access
+E0045,U022,Entra ID,EntraID-User,Read,No,2023-02-25,A. Reyes (IAM Team),2026-03-02,Required for role responsibilities
+E0046,U022,Epic EHR,Epic-ClinicalDocumenter,Write,No,2025-07-09,System Auto-Provision,2025-07-26,Approved during onboarding
+E0047,U022,Finance ERP,ERP-GLViewer,Read,No,2022-09-15,J. Okafor (IT Security),2026-03-08,Required for role responsibilities
+E0048,U023,Entra ID,EntraID-AppOwner,Read,No,2025-02-28,System Auto-Provision,2026-03-13,Departmental standard access
+E0049,U023,Epic EHR,Epic-ClinicalViewer,Read,No,2023-08-18,System Auto-Provision,2026-03-20,Required for role responsibilities
+E0050,U024,Entra ID,EntraID-AppOwner,Write,No,2024-05-20,A. Reyes (IAM Team),2025-11-13,Approved during onboarding
+E0051,U024,Epic EHR,Epic-ClinicalDocumenter,Write,No,2021-05-31,System Auto-Provision,2026-03-24,Required for role responsibilities
+E0052,U025,Entra ID,EntraID-Helpdesk,Write,No,2026-03-29,J. Okafor (IT Security),2026-03-18,Approved during onboarding
+E0053,U025,Epic EHR,Epic-ClinicalDocumenter,Write,No,2025-02-14,J. Okafor (IT Security),2026-03-06,Required for role responsibilities
+E0054,U026,Entra ID,EntraID-Helpdesk,Write,No,2024-07-14,A. Reyes (IAM Team),2026-04-01,Approved during onboarding
+E0055,U027,Entra ID,EntraID-AppOwner,Read,No,2024-03-14,System Auto-Provision,2026-03-18,Required for role responsibilities
+E0056,U027,Finance ERP,ERP-APClerk,Write,No,2024-07-27,System Auto-Provision,2026-03-16,Departmental standard access
+E0057,U027,Finance ERP,ERP-APApprover,Admin,Yes,2025-01-16,A. Reyes (IAM Team),2026-03-02,
+E0058,U028,Entra ID,EntraID-AppOwner,Write,No,2025-09-22,System Auto-Provision,2026-03-23,Departmental standard access
+E0059,U029,Entra ID,EntraID-Helpdesk,Read,No,2023-04-05,A. Reyes (IAM Team),2026-03-17,Departmental standard access
+E0060,U030,Entra ID,EntraID-User,Read,No,2025-12-24,A. Reyes (IAM Team),2025-12-26,Departmental standard access
+E0061,U030,Epic EHR,Epic-ClinicalDocumenter,Write,No,2025-04-03,A. Reyes (IAM Team),2025-12-27,Required for role responsibilities
+E0062,U031,Entra ID,EntraID-AppOwner,Write,No,2022-09-15,A. Reyes (IAM Team),2026-03-09,Required for role responsibilities
+E0063,U031,Epic EHR,Epic-ClinicalDocumenter,Read,No,2025-08-11,A. Reyes (IAM Team),2026-04-01,Departmental standard access
+E0064,U032,Entra ID,EntraID-AppOwner,Read,No,2025-08-18,A. Reyes (IAM Team),2026-03-22,Approved during onboarding
+E0065,U032,Epic EHR,Epic-ClinicalDocumenter,Write,No,2025-02-17,A. Reyes (IAM Team),2026-03-26,Departmental standard access
+E0066,U032,Finance ERP,ERP-APClerk,Write,No,2025-03-08,A. Reyes (IAM Team),2025-10-23,Required for role responsibilities
+E0067,U033,Entra ID,EntraID-AppOwner,Write,No,2025-05-15,J. Okafor (IT Security),2026-03-15,Approved during onboarding
+E0068,U034,Entra ID,EntraID-Helpdesk,Read,No,2024-11-24,A. Reyes (IAM Team),2026-03-04,Departmental standard access
+E0069,U035,Entra ID,EntraID-User,Read,No,2024-10-20,A. Reyes (IAM Team),2026-03-11,Departmental standard access
+E0070,U035,Epic EHR,Epic-ClinicalViewer,Write,No,2024-07-02,J. Okafor (IT Security),2025-09-24,Required for role responsibilities
+E0071,U035,Finance ERP,ERP-APClerk,Read,No,2024-11-14,System Auto-Provision,2026-03-30,Required for role responsibilities
+E0072,U036,Entra ID,EntraID-Helpdesk,Write,No,2026-01-04,A. Reyes (IAM Team),2026-03-13,Departmental standard access
+E0073,U036,Epic EHR,Epic-ClinicalViewer,Read,No,2026-01-19,A. Reyes (IAM Team),2025-08-08,Required for role responsibilities
+E0074,U037,Entra ID,EntraID-AppOwner,Read,No,2026-02-20,J. Okafor (IT Security),2026-03-29,Departmental standard access
+E0075,U037,Epic EHR,Epic-ClinicalDocumenter,Write,No,2024-04-08,A. Reyes (IAM Team),2026-04-01,Departmental standard access
+E0076,U038,Entra ID,EntraID-Helpdesk,Read,No,2023-12-06,A. Reyes (IAM Team),2026-03-02,Departmental standard access
+E0077,U038,Finance ERP,ERP-APClerk,Read,No,2025-11-21,J. Okafor (IT Security),2026-03-03,Departmental standard access
+E0078,U039,Entra ID,EntraID-AppOwner,Write,No,2022-09-28,A. Reyes (IAM Team),2026-03-28,Approved during onboarding
+E0079,U039,Epic EHR,Epic-ClinicalDocumenter,Read,No,2024-01-06,J. Okafor (IT Security),2026-03-07,Approved during onboarding
+E0080,U040,Entra ID,EntraID-AppOwner,Write,No,2025-09-09,A. Reyes (IAM Team),2026-03-03,Approved during onboarding
+E0081,U040,Epic EHR,Epic-ClinicalDocumenter,Read,No,2024-09-27,System Auto-Provision,2025-09-12,Departmental standard access
+E0082,U041,Entra ID,EntraID-User,Write,No,2024-01-16,A. Reyes (IAM Team),2026-04-01,Required for role responsibilities
+E0083,U041,Epic EHR,Epic-ClinicalDocumenter,Write,No,2025-01-20,System Auto-Provision,2025-08-13,Approved during onboarding
+E0084,U042,Entra ID,EntraID-Helpdesk,Write,No,2024-07-18,System Auto-Provision,2026-03-11,Required for role responsibilities
+E0085,U042,Epic EHR,Epic-ClinicalDocumenter,Write,No,2021-08-27,A. Reyes (IAM Team),2026-03-08,Departmental standard access
+E0086,U043,Entra ID,EntraID-AppOwner,Write,No,2025-10-26,J. Okafor (IT Security),2026-03-18,Approved during onboarding
+E0087,U043,Epic EHR,Epic-ClinicalViewer,Read,No,2024-05-12,System Auto-Provision,2026-03-25,Departmental standard access
+E0088,U044,Entra ID,EntraID-User,Write,No,2025-02-27,System Auto-Provision,2026-03-27,Approved during onboarding
+E0089,U044,Epic EHR,Epic-ClinicalViewer,Read,No,2025-06-16,J. Okafor (IT Security),2026-04-01,Departmental standard access
+E0090,U045,Entra ID,EntraID-AppOwner,Write,No,2025-12-29,J. Okafor (IT Security),2026-03-25,Required for role responsibilities
+E0091,U045,Epic EHR,Epic-ClinicalViewer,Read,No,2026-01-18,J. Okafor (IT Security),2026-03-27,Departmental standard access
+E0092,U046,Entra ID,EntraID-AppOwner,Write,No,2023-05-09,A. Reyes (IAM Team),2026-03-10,Required for role responsibilities
+E0093,U046,Epic EHR,Epic-ClinicalDocumenter,Read,No,2020-02-24,System Auto-Provision,2026-03-29,Approved during onboarding
+E0094,U047,Entra ID,EntraID-AppOwner,Write,No,2026-02-24,J. Okafor (IT Security),2026-03-05,Approved during onboarding
+E0095,U047,Epic EHR,Epic-ClinicalDocumenter,Write,No,2026-02-21,J. Okafor (IT Security),2025-08-24,Departmental standard access
+E0096,U047,Finance ERP,ERP-GLViewer,Read,No,2025-12-28,System Auto-Provision,2025-06-18,Departmental standard access
+E0097,U048,Entra ID,EntraID-User,Read,No,2020-09-01,J. Okafor (IT Security),2026-03-07,Required for role responsibilities
+E0098,U048,Epic EHR,Epic-ClinicalDocumenter,Write,No,2019-12-24,J. Okafor (IT Security),2025-06-15,Approved during onboarding
+E0099,U049,Entra ID,EntraID-User,Read,No,2026-02-15,A. Reyes (IAM Team),2026-03-12,Required for role responsibilities
+E0100,U049,Epic EHR,Epic-ClinicalDocumenter,Read,No,2025-11-20,J. Okafor (IT Security),2026-03-10,Departmental standard access
+E0101,U050,Entra ID,EntraID-AppOwner,Write,No,2024-10-27,J. Okafor (IT Security),2024-10-31,Departmental standard access
+E0102,U050,Epic EHR,Epic-ClinicalViewer,Write,No,2021-07-01,System Auto-Provision,2023-12-22,Approved during onboarding

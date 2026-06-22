@@ -1,0 +1,51 @@
+user_id,full_name,email,department,job_title,manager_id,employment_status,termination_date,account_created_date,last_login_date
+U001,Allison Hill,allison.hill@meridiangeneral.org,Nursing,Nurse Manager,,Active,,2021-08-02,2026-03-08
+U002,Noah Rhodes,noah.rhodes@meridiangeneral.org,Physicians,Chief of Medicine,,Active,,2018-02-21,2026-03-18
+U003,Angie Henderson,angie.henderson@meridiangeneral.org,Radiology,Radiology Manager,,Active,,2019-05-17,2026-03-15
+U004,Daniel Wagner,daniel.wagner@meridiangeneral.org,Laboratory,Lab Supervisor,,Active,,2018-10-13,2026-03-07
+U005,Cristian Santos,cristian.santos@meridiangeneral.org,Pharmacy,Pharmacy Manager,,Active,,2021-10-17,2026-03-06
+U006,Connie Lawrence,connie.lawrence@meridiangeneral.org,Finance,Controller,,Active,,2021-04-24,2026-03-28
+U007,Abigail Shaffer,abigail.shaffer@meridiangeneral.org,Human Resources,HR Director,,Active,,2018-03-07,2026-03-02
+U008,Gina Moore,gina.moore@meridiangeneral.org,IT,IT Director,,Active,,2018-07-11,2026-03-14
+U009,Gabrielle Davis,gabrielle.davis@meridiangeneral.org,Facilities,Facilities Manager,,Active,,2019-04-22,2026-03-02
+U010,Ryan Munoz,ryan.munoz@meridiangeneral.org,Patient Records,Records Supervisor,,Active,,2021-02-23,2026-03-13
+U011,Monica Herrera,monica.herrera@meridiangeneral.org,Facilities,Facilities Technician,U009,Active,,2021-06-21,2026-03-01
+U012,Jamie Arnold,jamie.arnold@meridiangeneral.org,Radiology,Radiologist,U003,Active,,2022-10-25,2026-03-22
+U013,Lisa Hensley,lisa.hensley@meridiangeneral.org,Physicians,Attending Physician,U002,Terminated,2025-12-28,2023-04-06,2024-12-14
+U014,Michele Williams,michele.williams@meridiangeneral.org,Pharmacy,Pharmacist,U005,Active,,2024-02-25,2026-03-25
+U015,Dylan Miller,dylan.miller@meridiangeneral.org,Physicians,Resident Physician,U002,Active,,2023-01-21,2026-03-03
+U016,Brian Ramirez,brian.ramirez@meridiangeneral.org,Laboratory,Lab Technician,U004,Active,,2019-11-23,2026-03-25
+U017,Holly Wood,holly.wood@meridiangeneral.org,Pharmacy,Pharmacy Technician,U005,Active,,2023-02-03,2026-03-18
+U018,Derek Zuniga,derek.zuniga@meridiangeneral.org,Physicians,Attending Physician,U002,Active,,2024-12-27,2026-03-25
+U019,Lisa Jackson,lisa.jackson@meridiangeneral.org,Pharmacy,Pharmacist,U005,Active,,2022-08-21,2026-03-15
+U020,Carla Gray,carla.gray@meridiangeneral.org,Nursing,Charge Nurse,U001,Active,,2023-07-02,2026-03-21
+U021,Margaret Hawkins DDS,margaret.hawkins.dds@meridiangeneral.org,Laboratory,Lab Technician,U004,Active,,2023-06-09,2026-03-10
+U022,Patty Perez,patty.perez@meridiangeneral.org,Pharmacy,Pharmacist,U005,Active,,2021-10-07,2026-03-28
+U023,Ethan Adams,ethan.adams@meridiangeneral.org,Patient Records,Records Clerk,U010,Active,,2023-01-22,2026-04-01
+U024,Tommy Walter,tommy.walter@meridiangeneral.org,Physicians,Attending Physician,U002,Active,,2020-03-25,2026-03-28
+U025,Matthew Foster,matthew.foster@meridiangeneral.org,Patient Records,Records Clerk,U010,Active,,2023-04-26,2026-03-17
+U026,Judy Baker,judy.baker@meridiangeneral.org,Facilities,Facilities Technician,U009,Active,,2020-04-14,2026-03-18
+U027,Justin Baker,justin.baker@meridiangeneral.org,Finance,AP Clerk,U006,Active,,2022-04-17,2026-03-17
+U028,Stephanie Ross,stephanie.ross@meridiangeneral.org,Facilities,Facilities Technician,U009,Active,,2024-09-10,2026-03-20
+U029,Zachary Hicks,zachary.hicks@meridiangeneral.org,Facilities,Facilities Technician,U009,Active,,2020-09-18,2026-03-01
+U030,Anthony Rodriguez,anthony.rodriguez@meridiangeneral.org,Patient Records,Records Clerk,U010,Terminated,2026-01-01,2024-06-24,2025-05-04
+U031,Rebecca Henderson,rebecca.henderson@meridiangeneral.org,Laboratory,Lab Technician,U004,Active,,2021-09-13,2026-03-06
+U032,James Ferrell,james.ferrell@meridiangeneral.org,IT,IT Support Technician,U008,Active,,2024-12-21,2025-09-30
+U033,Tricia Valencia,tricia.valencia@meridiangeneral.org,Facilities,Facilities Technician,U009,Active,,2021-12-21,2026-03-14
+U034,Nathan Maldonado,nathan.maldonado@meridiangeneral.org,Facilities,Facilities Technician,U009,Active,,2022-06-30,2026-03-24
+U035,Debra Davidson,debra.davidson@meridiangeneral.org,IT,IT Security Analyst,U008,Active,,2024-01-24,2026-03-22
+U036,Jeffrey Chavez,jeffrey.chavez@meridiangeneral.org,Nursing,Registered Nurse,U001,Active,,2025-08-07,2025-11-09
+U037,Sherri Baker,sherri.baker@meridiangeneral.org,Nursing,Registered Nurse,U001,Active,,2019-10-04,2026-03-05
+U038,Cassandra Gaines,cassandra.gaines@meridiangeneral.org,Facilities,Facilities Technician,U009,Active,,2022-02-14,2026-03-09
+U039,Elizabeth Fowler,elizabeth.fowler@meridiangeneral.org,Patient Records,Records Clerk,U010,Active,,2021-09-22,2026-03-13
+U040,Brittany Farmer,brittany.farmer@meridiangeneral.org,Physicians,Attending Physician,U002,Active,,2023-11-01,2026-03-04
+U041,Paula Moreno,paula.moreno@meridiangeneral.org,Physicians,Attending Physician,U002,Active,,2023-07-08,2026-03-07
+U042,Fred Smith,fred.smith@meridiangeneral.org,Laboratory,Lab Technician,U004,Active,,2021-02-18,2025-07-17
+U043,Sherry Decker,sherry.decker@meridiangeneral.org,Pharmacy,Pharmacy Technician,U005,Active,,2021-10-20,2025-10-19
+U044,Anthony Humphrey,anthony.humphrey@meridiangeneral.org,Physicians,Attending Physician,U002,Active,,2025-01-23,2026-03-16
+U045,Angelica Tucker,angelica.tucker@meridiangeneral.org,Radiology,Radiologist,U003,Active,,2024-06-12,2026-03-04
+U046,Philip Cannon,philip.cannon@meridiangeneral.org,Radiology,Radiologist,U003,Active,,2019-01-09,2026-03-30
+U047,John Pierce,john.pierce@meridiangeneral.org,Pharmacy,Pharmacy Technician,U005,Active,,2025-03-26,2026-03-13
+U048,Shane Henderson,shane.henderson@meridiangeneral.org,Pharmacy,Pharmacist,U005,Active,,2019-08-28,2026-03-21
+U049,Joshua Blair,joshua.blair@meridiangeneral.org,Nursing,Registered Nurse,U001,Active,,2025-07-20,2026-03-11
+U050,Eric Carney,eric.carney@meridiangeneral.org,Nursing,Registered Nurse,U001,Terminated,2025-10-18,2021-01-31,2024-11-13
